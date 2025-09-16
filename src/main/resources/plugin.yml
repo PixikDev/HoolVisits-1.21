@@ -4,3 +4,13 @@ main: pixik.ru.hoolvisits.HoolVisits
 api-version: '1.21'
 authors: [PixikDev]
 description: Плагин на визитки
+
+commands:
+  visit:
+    description: Управление визитками
+    usage: /visit <create|open|edit|remove>
+
+permissions:
+  visitcard.use:
+    description: Разрешение на использование визиток
+    default: true
