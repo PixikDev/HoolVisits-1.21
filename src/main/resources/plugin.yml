@@ -1,0 +1,6 @@
+name: HoolVisits
+version: '${project.version}'
+main: pixik.ru.hoolvisits.HoolVisits
+api-version: '1.21'
+authors: [PixikDev]
+description: Плагин на визитки
